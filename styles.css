@@ -386,7 +386,7 @@ body {
 
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   margin-bottom: 2rem;
 }
@@ -394,30 +394,39 @@ body {
 .product-mini {
   display: flex;
   flex-direction: column;
-  border: 1px solid #e6e6ea;
+  border: 1.5px solid #e6e6ea;
   border-radius: 6px;
-  padding: 1rem 1.1rem;
+  padding: 1.15rem 1.25rem;
   text-decoration: none;
   color: inherit;
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .product-mini:hover {
-  border-color: #999;
+  border-color: #888;
   background: #fafafa;
 }
 
-.product-mini strong {
-  font-size: 0.86rem;
+.product-mini .product-tag {
+  font-size: 0.65rem;
   font-weight: 600;
-  color: #2a2a2a;
-  margin-bottom: 0.3rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 0.4rem;
+}
+
+.product-mini strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.35rem;
 }
 
 .product-mini span {
-  font-size: 0.78rem;
-  color: #666;
-  line-height: 1.5;
+  font-size: 0.82rem;
+  color: #555;
+  line-height: 1.6;
 }
 
 @media (max-width: 768px) {
